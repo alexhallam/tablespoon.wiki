@@ -8,6 +8,7 @@ The docs used is `mkdocs`.
 pip install mkdocs
 pip install mkdocs-material # https://squidfunk.github.io/mkdocs-material/getting-started/
 pip install mkdocstrings #https://mkdocstrings.github.io/#installation
+pip install mkdocstrings[crystal,python]
 ```
 
 ## Test localhost
