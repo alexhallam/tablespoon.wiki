@@ -19,6 +19,8 @@ mkdocs serve
 
 # Push
 
+push new docs with 
+
 ```
-push new docs with `mkdocs gh-deploy --force`
+mkdocs gh-deploy --force
 ```
