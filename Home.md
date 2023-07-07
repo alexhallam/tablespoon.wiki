@@ -1,5 +1,13 @@
 Welcome to the tablespoon wiki!
 
+# Deploy New Package
+
+1. Update Version in `pyproject.toml`
+2. Run `poetry update`
+3. Build `poetry build`
+4. Share `poetry publish`
+
+
 The docs used is `mkdocs`. 
 
 ## Install needed packages
