@@ -1,5 +1,15 @@
 Welcome to the tablespoon wiki!
 
+# Make Edits
+
+1. `git clone <pkg>`
+2. `cd <pkg>`
+3. `poetry shell`
+4. `poetry update`
+5. Make function changes
+6. `poetry update`
+7. `python <scratch.py>` Run file used for testing functions while in `poetry shell`
+
 # Deploy New Package
 
 1. Update Version in `pyproject.toml`
