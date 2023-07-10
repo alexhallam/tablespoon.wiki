@@ -15,7 +15,7 @@ Welcome to the tablespoon wiki!
 1. Update Version in `pyproject.toml`
 2. Run `poetry update`
 3. Build `poetry build`
-4. Share `poetry poetry publish -u pypi_username -p pypi_pass`
+4. Share `poetry publish -u pypi_username -p pypi_pass`
 
 
 The docs used is `mkdocs`. 
